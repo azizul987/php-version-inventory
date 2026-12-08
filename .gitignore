@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+
+# Hasil lokal yang dapat memuat hostname atau alamat IP
+hostnames.json
+records.json
+clean.json
+jumlah_versi.json
+jumlah_versi_filter.json
+versi_selesai.json
+
+# Hasil pencarian yang dipisah berdasarkan domain
+hostnames_*.json
+records_*.json
+clean_*.json
+jumlah_versi_*.json
+versi_selesai_*.json
