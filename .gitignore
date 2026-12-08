@@ -1,5 +1,6 @@
 .venv/
 __pycache__/
+php_versions.json
 
 # Hasil lokal yang dapat memuat hostname atau alamat IP
 hostnames.json

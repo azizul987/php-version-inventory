@@ -21,15 +21,21 @@ Skrip untuk mencari banner PHP lewat Shodan dan menyimpan hasil inventaris hostn
    python -m pip install shodan packaging
    ```
 
-3. Buka `yoo.py`, lalu isi `AUTHORIZED_DOMAIN` dengan domain yang memang boleh kamu periksa. Biarkan kosong kalau belum ada izin.
+3. Buat daftar versi PHP:
 
-4. Pasang API key Shodan di terminal:
+   ```bash
+   python3 make_ver.py
+   ```
+
+4. Buka `yoo.py`, lalu isi `AUTHORIZED_DOMAIN` dengan domain yang memang boleh kamu periksa. Biarkan kosong kalau belum ada izin.
+
+5. Pasang API key Shodan di terminal:
 
    ```bash
    export SHODAN_API_KEY="API_KEY_KAMU"
    ```
 
-5. Jalankan:
+6. Jalankan:
 
    ```bash
    python3 yoo.py
@@ -39,6 +45,6 @@ Skrip berhenti kalau `AUTHORIZED_DOMAIN` kosong atau formatnya tidak valid. Penc
 
 ## Hasil
 
-Skrip menyimpan hasil lokal ke `hostnames.json`, `records.json`, `jumlah_versi.json`, dan `clean.json`. File hasil ini tidak dilacak Git karena bisa berisi hostname atau alamat IP.
+`make_ver.py` menghasilkan `php_versions.json`, yang diabaikan Git. Hasil pencarian disimpan di `hostnames_<domain>.json`, `records_<domain>.json`, `jumlah_versi_<domain>.json`, `versi_selesai_<domain>.json`, dan `clean_<domain>.json`; file-file itu juga diabaikan Git.
 
 Jangan unggah API key ke GitHub. Kalau key terlanjur terunggah, cabut dan buat key baru.
